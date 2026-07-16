@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  color: #cbd5e1;
+  background: radial-gradient(circle at 50% 30%, #0f2027 0%, #0a0f14 70%);
+}
+
+/* Canvas của đĩa Petri có viền phát sáng nhẹ. */
+.petri-canvas {
+  border-radius: 12px;
+  box-shadow:
+    0 0 0 1px rgba(34, 211, 238, 0.15),
+    0 0 40px rgba(34, 211, 238, 0.08) inset;
+  cursor: crosshair;
+}
+
+.petri-canvas.play-mode {
+  cursor: default;
+}
